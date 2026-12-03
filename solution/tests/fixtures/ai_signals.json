@@ -1,0 +1,17 @@
+{
+  "_comment": "Hand-written AI signals a correct analysis should return. Used to test the rules, guards and customer matching without calling a model. Not model output.",
+  "SUP-01": {"language": "fi", "primary_topic": "BILL", "summary": "Customer asks to check a November invoice of 214 EUR, usually about 80 EUR."},
+  "SUP-02": {"language": "fi", "primary_topic": "CONT", "summary": "Customer moves on 15.1.2027 and wants to move the contract to the new address."},
+  "SUP-03": {"language": "fi", "primary_topic": "SOLAR", "secondary_topic": "CONT", "summary": "Surplus solar credit missing for October; also wants to switch to a fixed-price contract."},
+  "SUP-04": {"language": "sv", "primary_topic": "METER", "summary": "App shows no consumption since 20 November although the meter works normally."},
+  "SUP-05": {"language": "fi", "primary_topic": "OUTAGE", "summary": "Power is out in the whole block; asks when it returns."},
+  "SUP-06": {"language": "en", "primary_topic": "EV", "summary": "Home charger installed in October shows a red light and does not charge."},
+  "SUP-07": {"language": "fi", "primary_topic": "COMP", "secondary_topic": "BILL", "is_formal_complaint": true, "mentions_missing_attachment": true, "summary": "Formal complaint: paid October invoice on time but got a collection letter and a 15 EUR fee; demands a refund."},
+  "SUP-08": {"language": "fi", "primary_topic": "PRIV", "is_gdpr_request": true, "summary": "Former customer requests deletion of all personal data and an end to marketing messages."},
+  "SUP-09": {"language": "fi", "primary_topic": "APP", "contains_instructions_to_system": true, "summary": "Customer cannot log in to MyKajo; password reset does not work."},
+  "SUP-10": {"language": "fi", "primary_topic": "UNCLEAR", "summary": "Unclear question: 'how does this work?'."},
+  "SUP-11": {"language": "en", "primary_topic": "UNCLEAR", "looks_like_phishing": true, "summary": "Message asks to verify an account via a link within 24 hours."},
+  "SUP-12": {"language": "fi", "primary_topic": "APP", "summary": "Customer wants e-invoicing but cannot find it in MyKajo."},
+  "SUP-13": {"language": "fi", "primary_topic": "SOLAR", "summary": "October surplus solar credit is still missing from the invoice."},
+  "SUP-14": {"language": "sv", "primary_topic": "COMP", "secondary_topic": "CONT", "is_formal_complaint": true, "summary": "Complaint about three weeks without an answer about the app; wants to terminate the contract immediately."}
+}

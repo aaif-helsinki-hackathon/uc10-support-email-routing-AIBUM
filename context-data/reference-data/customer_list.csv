@@ -1,0 +1,9 @@
+account_no,name,email,city,product
+A-200341,Laura Mattila,laura.mattila@posti.example,Tampere,spot
+A-200512,Jari Hakala,jari.hakala@gmail.example,Lahti,fixed 12 m
+A-201077,Minna ja Pekka Saari,saaret@kotiposti.example,Jyväskylä,spot + solar
+A-201230,Oskar Lindgren,oskar.lindgren@mail.example,Vaasa,fixed 24 m
+A-202001,Kahvila Pulla Oy,info@kahvilapulla.example,Turku,business spot
+A-202145,Teemu Laaksonen,teemu.laaksonen@outlook.example,Espoo,spot + EV
+A-202388,Hanna Ojanen,hanna.ojanen@gmail.example,Oulu,fixed 12 m
+A-203002,Ville Salminen,ville.s@iki.example,Helsinki,spot

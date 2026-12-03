@@ -1,0 +1,25 @@
+# UC10 settings. No secrets here: keys go in solution/.env (see .env.example).
+
+[llm]
+# "openai" (hackathon key, model gpt-6-luna) or "aitta" (open model on LUMI, data stays in Finland).
+# The environment variable LLM_PROVIDER overrides this value.
+provider = "openai"
+prompt_version = "uc10-prompt-v1"
+
+[routing]
+# Below this probability for the proposed category, the case goes to "Needs triage" (rule R2).
+confidence_threshold = 0.5
+
+[company]
+name = "Kajo Energia Oy"
+own_domains = ["kajo-energia.example"]
+brand_tokens = ["kajo"]
+security_contact = "security@kajo-energia.example"
+
+[paths]
+# Relative to the repository root.
+routing_list = "context-data/reference-data/routing_list.csv"
+customer_list = "context-data/reference-data/customer_list.csv"
+outage_template = "context-data/templates/outage_redirect_template.md"
+sample_inputs = "context-data/sample-inputs"
+crm_database = "solution/data/crm.sqlite"

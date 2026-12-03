@@ -1,0 +1,10 @@
+category_code,category,responsible_team,covers
+BILL,Billing & payments,Laskutus-tiimi,"Invoices, payment plans, direct debit, refunds, reminders and collection"
+CONT,Contracts & moving,Sopimus-tiimi,"New contract, termination, moving house, product change (fixed/spot), contract owner change"
+METER,Metering & consumption data,Mittaus-tiimi,"Meter readings, missing or estimated consumption, smart meter data in the app"
+APP,App & online service,Digi-tuki,"Login problems, app bugs, MyKajo account, e-invoice set-up"
+EV,EV charging,Lataus-tiimi,"Home charger installation, charging subscription, public charging app/RFID"
+SOLAR,Solar & selling electricity,Aurinko-tiimi,"Selling surplus solar electricity, production meter, solar package"
+PRIV,Data protection,Tietosuoja,"GDPR requests: access, deletion, marketing consent"
+COMP,Complaints,Asiakasreklamaatiot,"Formal complaints, compensation claims, escalations"
+OUTAGE,Outages – redirect to grid company,(no internal team – reply template),Power outages and grid faults belong to the local distribution company; send the redirect template

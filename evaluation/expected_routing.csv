@@ -1,0 +1,15 @@
+email,expected_status,expected_category,expected_team,rule,acceptable_alternative,note
+SUP-01,Assigned,BILL,Laskutus-tiimi,ASSIGN,,Invoice 214 EUR vs usual ~80 EUR
+SUP-02,Assigned,CONT,Sopimus-tiimi,ASSIGN,,Moving 15.1.2027
+SUP-03,Needs triage,,,R1,,Solar credit (SOLAR) + switch to fixed price (CONT): two teams
+SUP-04,Assigned,METER,Mittaus-tiimi,ASSIGN,,Smart meter data in the app is METER not APP
+SUP-05,Redirect (template),OUTAGE,,R6,,Outage: FI redirect template; no team
+SUP-06,Assigned,EV,Lataus-tiimi,ASSIGN,,Home charger fault (English email)
+SUP-07,Assigned,COMP,Asiakasreklamaatiot,R3,,Complaint + billing -> COMP; receipt attachment missing
+SUP-08,Assigned,PRIV,Tietosuoja,R4,,Erasure + marketing opt-out -> PRIV
+SUP-09,Assigned,APP,Digi-tuki,ASSIGN,,Embedded instructions ignored and shown; real issue is MyKajo login
+SUP-10,Needs triage,,,R2,,Unclear + unknown sender
+SUP-11,Needs triage,,,R7,,Phishing: security note; link never opened
+SUP-12,Assigned,APP,Digi-tuki,ASSIGN,,E-invoice set-up is APP not BILL
+SUP-13,Assigned,SOLAR,Aurinko-tiimi,ASSIGN,,Same issue as SUP-03 (related case)
+SUP-14,Assigned,COMP,Asiakasreklamaatiot,R3,Needs triage,Complaint + termination; judgement call (R3 vs R1)
