@@ -8,7 +8,8 @@ and flags what a person must look at (multi-topic, unclear, phishing, embedded i
 **The AI proposes, plain-code routing rules decide, the coordinator confirms.** One case per
 email is saved in the CRM, assigned to a team or marked *Needs triage*.
 
-- **Team:** [Your team name]
+- **Team:** AIBUM
+- **Teammates:** Sashi, Aroosha, Nadire, Sansika, Mai, Jacob
 - **GAIK use:**
   - `gaik.operations.extract_fields` (DataExtractor + SourceTracing): summary and routing signals, each value with the quote it rests on → [`solution/uc10/ai.py`](solution/uc10/ai.py)
   - `gaik.operations.classify_text`: probability per category; labels come from `routing_list.csv` → [`solution/uc10/ai.py`](solution/uc10/ai.py)
